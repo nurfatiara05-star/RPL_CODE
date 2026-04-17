@@ -1,22 +1,21 @@
-def proses(u, p, n):
-    if u == "admin" and p == "123":
-        login = True
-    else:
-        login = False
+def is_login(username, password):
+    return username == "admin" and password == "123"
 
-    if n > 60:
-        lulus = True
-    else:
-        lulus = False
+def is_lulus(nilai):
+    return nilai > 60
 
-    if login == True:
-        print("Login berhasil")
-    else:
-        print("Login gagal")
+# proses
+login_status = is_login("admin", "123")
+lulus_status = is_lulus(80)
 
-    if lulus == True:
-        print("Lulus")
-    else:
-        print("Tidak lulus")
+# output
+if login_status:
+    print("Login berhasil")
+else:
+    print("Login gagal")
 
-proses("admin", "123", 80)
+if lulus_status:
+    print("Lulus")
+else:
+    print("Tidak lulus")
+
